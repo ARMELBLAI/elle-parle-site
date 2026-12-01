@@ -2,64 +2,49 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Politique de confidentialité de l’application ELLE PARLE.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Politique de confidentialité de l’application communautaire ELLE PARLE.">
   <title>Politique de confidentialité — ELLE PARLE</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="wrap">
   <p><a href="index.html">← Accueil ELLE PARLE</a></p>
-  <p class="eyebrow">ELLE PARLE · Version du 19 novembre 2026</p>
+  <p class="eyebrow">ELLE PARLE · Mise à jour : 1er décembre 2026</p>
   <h1>Politique de confidentialité</h1>
-  <p>Cette page explique les données utilisées par l’application communautaire ELLE PARLE et les limites actuelles de leur suppression et de leur conservation.</p>
+  <p>Cette politique explique les données traitées par l’application ELLE PARLE, un espace communautaire réservé aux femmes adultes en Côte d’Ivoire, et la manière de demander leur suppression.</p>
 
-  <h2>Responsable et contacts</h2>
-  <p>Le responsable indiqué pour ELLE PARLE est <strong>BLAI BOMBADE ARMEL</strong>, sous le nom public de développeur <strong>MELOBAB</strong>, à Abidjan, Cocody, Côte d’Ivoire.</p>
+  <h2>Responsable et contact</h2>
+  <p>Le service est exploité sous le nom MELOBAB par BLAI BOMBADE ARMEL, à Abidjan, Cocody, Côte d’Ivoire. Pour toute question concernant les données ou une demande de suppression, écris à <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a>. Pour l’assistance générale : <a href="mailto:elleparle9@gmail.com">elleparle9@gmail.com</a>.</p>
+
+  <h2>Données traitées</h2>
   <ul>
-    <li>Confidentialité et demandes relatives aux données : <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a></li>
-    <li>Support : <a href="mailto:elleparle9@gmail.com">elleparle9@gmail.com</a></li>
+    <li><strong>Compte :</strong> pseudonyme, identifiant technique et mot de passe gérés par Firebase Authentication. L’adresse e-mail est facultative. Si tu la fournis, elle est vérifiée et sert à te connecter et à réinitialiser ton mot de passe. Sans adresse e-mail, la récupération automatisée du mot de passe n’est pas disponible. Aucun numéro de téléphone n’est demandé.</li>
+    <li><strong>Inscription et préférences :</strong> confirmation que tu es une femme adulte, versions des conditions et de cette politique acceptées et date d’acceptation. Le profil privé contient également des valeurs par défaut « préfère ne pas dire » pour la situation familiale et les enfants; l’application ne demande pas ces réponses dans le formulaire actuel.</li>
+    <li><strong>Profil et activité :</strong> pseudonyme, pays (Côte d’Ivoire), publications, choix d’anonymat, catégories, commentaires, réactions, favoris, blocages, notifications et signalements.</li>
+    <li><strong>Sécurité :</strong> Firebase Authentication traite des informations techniques de connexion, notamment adresse IP et agent utilisateur, pour sécuriser le service et prévenir les abus. Les règles de base limitent l’accès aux données selon le compte et son rôle.</li>
   </ul>
 
-  <h2>Données utilisées</h2>
-  <p>Selon les fonctions utilisées, l’application traite :</p>
-  <ul>
-    <li><strong>Compte :</strong> pseudonyme, identifiant technique du compte et mot de passe géré par Supabase Auth. L’application ne demande pas d’adresse e-mail ou de numéro de téléphone comme identifiant de connexion.</li>
-    <li><strong>Inscription et préférences :</strong> confirmation que la personne est une femme âgée d’au moins 18 ans, acceptation des conditions et de cette politique, ainsi que les versions acceptées. Cette confirmation est demandée par le parcours d’inscription; l’application ne vérifie pas l’âge ou le genre par pièce justificative.</li>
-    <li><strong>Activité et contenu :</strong> publications, choix de publication anonyme, commentaires, réactions, favoris, blocages, notifications et signalements.</li>
-    <li><strong>Sécurité :</strong> données techniques nécessaires à l’authentification et à la prévention des abus. Le mécanisme d’inscription utilise un condensat HMAC d’adresse IP pour limiter les tentatives; la configuration et la durée des journaux techniques du prestataire ne sont pas maîtrisées intégralement par l’application.</li>
-  </ul>
+  <h2>Utilisation des données</h2>
+  <p>Ces données permettent de créer et sécuriser les comptes, faire fonctionner l’espace communautaire, conserver les choix privés, afficher les publications, appliquer les blocages, traiter les signalements et répondre aux demandes d’assistance. Une publication dite anonyme masque le pseudonyme aux autres membres; le lien avec le compte reste conservé dans la base et peut être accessible aux personnes habilitées pour la sécurité ou la modération.</p>
 
-  <h2>Utilisation du service et visibilité</h2>
-  <p>Ces données servent à créer et sécuriser les comptes, afficher les publications et interactions, appliquer les préférences de blocage, traiter les signalements et répondre aux demandes envoyées au support.</p>
-  <p>Pour une publication marquée anonyme, le pseudonyme n’est pas affiché aux autres membres. Le compte propriétaire reste associé techniquement à la publication afin de permettre la gestion et la sécurité du service. L’anonymat vis-à-vis des autres membres n’est donc pas une garantie d’anonymat absolu envers les personnes habilitées ou les prestataires techniques.</p>
-  <p>Les publications et commentaires sont du contenu utilisateur. Évite d’y inclure des renseignements qui pourraient t’identifier ou des informations sensibles que tu ne souhaites pas partager.</p>
-
-  <h2>Prestataires et hébergement</h2>
-  <p>Le backend de l’application (base de données, authentification et fonctions serveur) est hébergé par Supabase. Le projet actif est configuré dans la région Europe de l’Ouest (Paris). Le site de cette politique est hébergé par GitHub Pages. Les demandes de support et de confidentialité sont reçues par e-mail via Gmail.</p>
-  <p>Ces prestataires traitent certaines données nécessaires à leurs services. Le responsable ne contrôle pas tous leurs journaux techniques ni la durée de conservation de leurs sauvegardes. Consulte leurs politiques respectives pour leurs propres traitements. ELLE PARLE ne propose actuellement ni publicité, ni achat intégré, ni abonnement; cette information ne vaut que pour la version décrite ici.</p>
+  <h2>Prestataires, régions et partage</h2>
+  <p>L’application utilise Firebase Authentication pour les comptes et Cloud Firestore pour les données communautaires. Firestore est configuré en région europe-west1 (Belgique). Firebase indique que les données Firebase Authentication sont traitées aux États-Unis. Des données historiques de l’ancien service Supabase restent conservées à Paris et n’ont pas été migrées; le parcours de suppression Firebase ne les efface pas. Le site d’information est hébergé sur GitHub Pages et les demandes envoyées aux adresses de contact sont reçues par Gmail.</p>
+  <p>Dans la version actuelle, l’application ne contient pas de publicité ni de SDK d’analyse déclaré. Les données ne sont pas vendues ni partagées à des fins publicitaires. Elles peuvent être accessibles aux prestataires techniques nécessaires au fonctionnement du service et aux personnes habilitées qui traitent les demandes de sécurité ou de modération.</p>
 
   <h2>Sécurité</h2>
-  <p>Le service s’appuie notamment sur les contrôles d’accès de la base et les mécanismes d’authentification de Supabase. Les échanges avec les services hébergés utilisent HTTPS. Aucun dispositif ne peut garantir une sécurité absolue; signale toute activité suspecte à l’adresse de support.</p>
+  <p>Les échanges avec les services utilisent HTTPS. Des règles d’accès Firestore limitent les lectures et écritures aux comptes autorisés. L’application fonctionne actuellement avec l’offre Firebase Spark et n’a pas de limiteur serveur personnalisé. Aucune mesure de sécurité ne peut garantir un risque nul; contacte-nous si tu repères un problème.</p>
 
-  <h2>Conservation</h2>
-  <p>Les règles suivantes distinguent le fonctionnement actuellement prévu des objectifs qui ne sont pas encore automatisés :</p>
-  <ul>
-    <li>Le compte et le profil sont conservés jusqu’à une demande de suppression du compte.</li>
-    <li>Les publications et commentaires restent jusqu’à leur suppression par leur auteur, à la suite d’une demande de suppression du compte ou d’une mesure de modération, selon le cas.</li>
-    <li>Les favoris et blocages restent jusqu’au retrait de l’action ou à la suppression du compte.</li>
-    <li>Pour les signalements clôturés, l’objectif de conservation est de 90 jours après clôture. Une purge automatique à ce délai n’est pas actuellement confirmée comme active. Un dossier peut être conservé plus longtemps si cela est nécessaire pour traiter un incident, un litige ou une obligation applicable.</li>
-    <li>Pour les journaux de sécurité, l’objectif est un plafond de 12 mois, sous réserve des réglages réellement disponibles chez le prestataire; ce plafond n’est pas confirmé comme imposé techniquement à tous les journaux.</li>
-    <li>La durée des sauvegardes dépend du prestataire et n’a pas été vérifiée pour chaque copie. La suppression dans l’application ne permet pas de garantir l’effacement immédiat des sauvegardes ou journaux du prestataire.</li>
-  </ul>
+  <h2>Conservation et suppression</h2>
+  <p>Tu peux lancer la suppression depuis <strong>Paramètres → Supprimer mon compte</strong> dans l’application, après confirmation de ton mot de passe. Lorsque l’opération aboutit, elle supprime le compte Firebase, les profils public et privé, les publications dont tu es l’autrice, ainsi que les commentaires, réactions, favoris, blocages, notifications et signalements associés à ton compte. En cas d’erreur affichée, contacte le support pour demander un suivi.</p>
+  <p>Tu peux aussi adresser une demande à <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a> ou utiliser <a href="suppression.html">la page de suppression</a>. Cette voie est traitée manuellement et n’efface pas les données automatiquement. N’envoie jamais ton mot de passe par e-mail.</p>
+  <p>Les dossiers de modération concernant un contenu ou un compte signalé et les journaux techniques peuvent être conservés séparément lorsqu’ils sont nécessaires à la sécurité, au traitement d’un incident ou à une obligation applicable. Leur durée opérationnelle exacte n’est pas établie et aucune purge automatique des signalements n’est déployée. Les délais de conservation Firestore et de ses sauvegardes ne sont pas confirmés. Firebase indique conserver les adresses IP de connexion pendant quelques semaines et supprimer les autres données d’authentification des systèmes actifs et sauvegardes dans les 180 jours après la suppression d’un compte. Les données historiques Supabase à Paris nécessitent une demande distincte.</p>
 
-  <h2>Suppression du compte et demandes relatives aux données</h2>
-  <p>Une fonction de suppression est proposée dans l’application. Elle demande la suppression du compte et des données associées, mais une erreur technique ou des données de modération, de sécurité, des journaux ou des sauvegardes peuvent empêcher un effacement immédiat ou complet. Si l’application signale un échec, ou si tu ne peux plus te connecter, utilise la <a href="suppression.html">procédure de suppression accessible sans connexion</a>. Une demande par e-mail est examinée manuellement. La connaissance d’un pseudonyme ne suffit pas à prouver le contrôle du compte; ne transmets jamais ton mot de passe par e-mail.</p>
+  <h2>Personnes mineures</h2>
+  <p>ELLE PARLE est réservée aux femmes âgées d’au moins 18 ans. Les personnes mineures ne sont pas autorisées à créer un compte.</p>
 
   <h2>Demandes et réclamations</h2>
-  <p>Pour poser une question ou exercer une demande relative à tes données, écris à <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a>. Le responsable examinera la demande et pourra demander une vérification proportionnée du contrôle du compte avant d’agir. Pour les informations relatives à l’autorité de protection des données en Côte d’Ivoire, consulte le site officiel de l’ARTCI : <a href="https://www.autoritedeprotection.ci/">autoritedeprotection.ci</a>. Cette page ne prétend pas que des formalités auprès de l’autorité ont été accomplies.</p>
-
-  <footer><p>Dernière mise à jour : 19 novembre 2026. Contact confidentialité : <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a>.</p></footer>
+  <p>Pour consulter une question relative à tes données ou demander leur suppression, contacte <a href="mailto:elleparle8@gmail.com">elleparle8@gmail.com</a>. Pour l’assistance : <a href="mailto:elleparle9@gmail.com">elleparle9@gmail.com</a>. Pour les informations sur l’autorité de protection des données en Côte d’Ivoire, consulte le site officiel de l’<a href="https://www.autoritedeprotection.ci/">ARTCI</a>. Cette notice n’affirme pas qu’une formalité a été déposée auprès de l’autorité.</p>
 </main>
 </body>
 </html>
